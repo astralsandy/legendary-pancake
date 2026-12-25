@@ -1,0 +1,26 @@
+/* Внешняя таблица стилей сайта «Открытые данные» */
+body {
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #222222;
+    margin: 14px 22px;
+}
+h1 { font-family: Georgia, "Times New Roman", serif; color: #0e4678; font-size: 26px; border-bottom: 2px solid #0e4678; padding-bottom: 4px; }
+h2 { color: #1e785a; font-size: 20px; margin-top: 26px; }
+h3 { color: #aa4628; font-size: 16px; }
+a { color: #0e4678; }
+a:hover { color: #aa4628; background-color: #fff3c4; }
+.lead { font-size: 16px; color: #333333; }
+.note { background-color: #fff8e1; border-left: 5px solid #e0a800; padding: 6px 12px; margin: 12px 0; }
+.defn { font-style: italic; color: #1e785a; }
+.fig { border: 1px solid #99aabb; background-color: #ffffff; padding: 6px; font-size: 12px; text-align: center; color: #444444; }
+.fig-left  { float: left;  margin: 4px 16px 8px 0; }
+.fig-right { float: right; margin: 4px 0 8px 16px; }
+table.data { border-collapse: collapse; width: 100%; margin: 10px 0; }
+table.data th { background-color: #0e4678; color: #ffffff; padding: 6px 8px; border: 1px solid #0e4678; text-align: left; }
+table.data td { border: 1px solid #99aabb; padding: 6px 8px; vertical-align: top; background-color: #ffffff; }
+table.data tr:nth-child(even) td { background-color: #eef4fa; }
+.nav { clear: both; margin-top: 30px; padding-top: 8px; border-top: 1px dashed #99aabb; }
+.top { font-size: 12px; }
+.toc { background-color: #ffffff; border: 1px solid #99aabb; padding: 8px 16px; display: inline-block; }
